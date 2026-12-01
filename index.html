@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tai Shih-Ting's engineering résumé, with selected FPGA and digital IC design projects.">
+  <title>Tai Shih-Ting | Digital Hardware Design</title>
+  <style>
+    :root { color-scheme: light; --ink: #162b35; --muted: #425963; --accent: #006457; --line: #c5d2ce; }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--ink); background: #fafcfb; font: 1rem/1.55 system-ui, sans-serif; }
+    main { max-width: 62rem; margin: 0 auto; padding: clamp(1.25rem, 5vw, 4rem); }
+    header { border-top: .35rem solid var(--accent); padding-top: 1.4rem; }
+    h1, h2 { font-family: Georgia, serif; }
+    h1 { margin: .2rem 0; font-size: clamp(2.7rem, 7vw, 4.5rem); line-height: 1.06; letter-spacing: -.04em; }
+    h2 { font-size: 1.55rem; line-height: 1.2; margin: 0 0 1rem; }
+    h3 { font-size: 1.08rem; line-height: 1.4; margin: 0; }
+    p { margin: .4rem 0; } ul { margin: .45rem 0 0; padding-left: 1.25rem; }
+    li + li { margin-top: .25rem; }
+    .field { color: var(--accent); font-weight: 650; }
+    .intro { max-width: 68ch; margin: 1rem 0; }
+    nav { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; margin: 1rem 0 .5rem; }
+    a { color: var(--accent); text-decoration-thickness: .09em; text-underline-offset: .19em; overflow-wrap: anywhere; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+    section { margin-top: 1.8rem; padding-top: 1.3rem; border-top: 1px solid var(--line); }
+    article + article { margin-top: 1.25rem; }
+    .date { color: var(--muted); font-size: .94rem; }
+    dl { display: grid; grid-template-columns: max-content 1fr; gap: .4rem 1.2rem; margin: 0; }
+    dt { font-weight: 650; } dd { margin: 0; }
+    @media (max-width: 34rem) { dl { display: block; } dt:not(:first-child) { margin-top: .6rem; } }
+    @media print { body { background: white; font-size: 10pt; } main { max-width: none; padding: 0; } h1 { font-size: 30pt; } section { margin-top: .8rem; padding-top: .5rem; } article { break-inside: avoid; } nav a:last-child { display: none; } }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Tai Shih-Ting</h1>
+    <p class="field">Digital hardware design · National Taiwan University</p>
+    <p class="intro">M.S. student at NTU GIEE (ICS) specializing in digital hardware design. Hands-on experience with FPGA-based architectures and hardware–software co-design for real-time DSP and machine learning. Skilled in Verilog, C/C++, Python, and collaborative engineering workflows.</p>
+    <nav aria-label="Contact and résumé">
+      <a href="mailto:timtai910119@gmail.com">timtai910119@gmail.com</a>
+      <a href="https://github.com/DuxtinTai">GitHub</a>
+      <a href="resume.pdf" download>Download résumé (PDF)</a>
+    </nav>
+  </header>
+
+  <section aria-labelledby="experience">
+    <h2 id="experience">Work experience</h2>
+    <h3>Design Verification Intern · MediaTek</h3>
+    <p class="date">Taipei, Taiwan · Jun–Aug 2026</p>
+    <p>Worked on design verification tasks in an industrial SoC development environment.</p>
+  </section>
+
+  <section aria-labelledby="projects">
+    <h2 id="projects">Selected projects</h2>
+    <article>
+      <h3>FPGA Edge AI System for Road-Incident Sound Recognition</h3>
+      <p class="date">PYNQ-Z2 · Sep 2023–Aug 2024</p>
+      <ul>
+        <li>Helped shape the MFSC–ShuffleNet architecture by coordinating module interactions and end-to-end integration.</li>
+        <li>Designed the BRAM ping-pong memory controller for MFSC preprocessing and integrated it with the ShuffleNet accelerator’s internal buffers.</li>
+        <li>Profiled PS–PL transfers to identify bandwidth limits. The system achieved real-time throughput and reduced on-chip memory usage by approximately 64%.</li>
+      </ul>
+      <p><a href="https://github.com/DuxtinTai/Implementation-of-FPGA-Based-Sound-Recognition-System">FPGA project and demo</a></p>
+    </article>
+    <article>
+      <h3>BCH Decoder · Key Equation Solver</h3>
+      <p class="date">Fall 2025</p>
+      <ul>
+        <li>Implemented and compared CS-RiBM and folded-SiBM key equation solvers. Post-synthesis area analysis guided design selection, with folded-SiBM reducing solver area by over 60%.</li>
+        <li>Used inversionless inclusion-form computation to reduce hardware complexity, then applied data gating and clock gating.</li>
+      </ul>
+      <p><a href="https://github.com/DuxtinTai/CVSD_2025/tree/main/1141_final">BCH decoder RTL and project report</a></p>
+    </article>
+  </section>
+
+  <section aria-labelledby="education">
+    <h2 id="education">Education</h2>
+    <article><h3>National Taiwan University</h3>
+      <p>M.S., Graduate Institute of Electronics Engineering, ICS Group</p>
+      <p class="date">Taiwan · Sep 2025–Sep 2027 (expected)</p>
+      <p>Research focus: Controllable Dynamic Architecture with Edge-Cloud Collaboration.</p></article>
+    <article><h3>National Central University</h3>
+      <p>B.S., Electrical Engineering · GPA 4.26/4.30</p>
+      <p class="date">Taiwan · Sep 2021–Jun 2025</p></article>
+    <article><h3>University of Arizona</h3>
+      <p>Exchange student, Electrical and Computer Engineering</p>
+      <p class="date">USA · Jan–May 2025</p>
+      <p>Rick Tsai Outstanding Student Overseas Scholarship recipient.</p></article>
+  </section>
+
+  <section aria-labelledby="awards">
+    <h2 id="awards">Awards</h2>
+    <ul>
+      <li><strong>1st place</strong> · Domestic Integrated Circuit Computer-Aided Design (ICCAD) Contest, 2022</li>
+      <li><strong>2nd place</strong> · AMD Design Contest, 2024</li>
+      <li><strong>Honorable mention</strong> · CIE Student Paper Competition, Electronics Category, 2024</li>
+      <li><strong>Phi Tau Phi Honor Award</strong> · Academic excellence in electrical engineering, 2025</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="skills">
+    <h2 id="skills">Expertise and activities</h2>
+    <dl>
+      <dt>Hardware</dt><dd>Verilog, SystemVerilog, RTL design and synthesis, FPGA real-time system integration, on-chip buffering, streaming pipelines, computer organization</dd>
+      <dt>Tools</dt><dd>Vivado, Synopsys DC, Cadence Innovus, Git</dd>
+      <dt>Languages</dt><dd>Mandarin (native), English (working proficiency)</dd>
+      <dt>Activities</dt><dd>Founder of the Enjoy Reading Book Club (ideaNCU), Tennis Club member, Wu Ta-You Science Camp participant (2025) and staff member (2026)</dd>
+    </dl>
+  </section>
+</main>
+</body>
+</html>
