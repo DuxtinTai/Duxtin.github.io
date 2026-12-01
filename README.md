@@ -1,4 +1,4 @@
-# Tai Shih-Ting
+# DUXTING · Tai Shih-Ting
 
 [Read the online résumé](https://duxtintai.github.io/Daxting.github.io/) · [Download the PDF](resume.pdf)
 
